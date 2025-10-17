@@ -1,0 +1,49 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore temporary files
+*.tmp
+*.temp
+*.log
+
+# Ignore backup files
+*.bak
+*.backup
+*~
+
+# Ignore cache files
+cache/
+tmp/
+temp/
+
+# Ignore uploaded files (if any)
+uploads/*
+!uploads/.gitkeep
+
+# Ignore sensitive configuration (if you have different config for production)
+# config/koneksi.php
+
+# Note: Biasanya koneksi.php di-commit karena ini project latihan
+# Tapi untuk production, password database harus di-ignore!
+
+# Ignore composer dependencies (if using composer)
+vendor/
+
+# Ignore node modules (if using npm)
+node_modules/
+
+# Ignore build files
+dist/
+build/
+
+# Keep empty folders
+!.gitkeep

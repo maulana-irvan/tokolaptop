@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preview UI - Toko Laptop</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .demo-section {
+            margin: 40px 0;
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+        .demo-title {
+            font-size: 1.5em;
+            color: #2d3748;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+        .color-box {
+            display: inline-block;
+            width: 100px;
+            height: 100px;
+            border-radius: 10px;
+            margin: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .color-box:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎨 UI DESIGN PREVIEW</h1>
+            <p>Modern & Interactive Design System</p>
+        </header>
+        
+        <nav>
+            <ul>
+                <li><a href="#" class="active">Dashboard</a></li>
+                <li><a href="#">Components</a></li>
+                <li><a href="#">Colors</a></li>
+                <li><a href="#">Animations</a></li>
+            </ul>
+        </nav>
+        
+        <div class="content">
+            <!-- Buttons Demo -->
+            <div class="demo-section">
+                <h2 class="demo-title">🔘 Buttons Collection</h2>
+                <button class="btn">Primary Button</button>
+                <button class="btn btn-success">Success Button</button>
+                <button class="btn btn-warning">Warning Button</button>
+                <button class="btn btn-danger">Danger Button</button>
+            </div>
+
+            <!-- Cards Demo -->
+            <div class="demo-section">
+                <h2 class="demo-title">📦 Dashboard Cards</h2>
+                <div class="dashboard-cards">
+                    <div class="card" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <h3>🖥️ Total Items</h3>
+                        <p>125</p>
+                    </div>
+                    <div class="card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <h3>👥 Users</h3>
+                        <p>48</p>
+                    </div>
+                    <div class="card" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <h3>🛒 Orders</h3>
+                        <p>89</p>
+                    </div>
+                    <div class="card" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <h3>💰 Revenue</h3>
+                        <p>Rp 50M</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Alerts Demo -->
+            <div class="demo-section">
+                <h2 class="demo-title">🔔 Alert Messages</h2>
+                <div class="alert alert-success">
+                    ✅ Data berhasil disimpan dengan sukses!
+                </div>
+                <div class="alert alert-error">
+                    ❌ Terjadi kesalahan! Silakan coba lagi.
+                </div>
+                <div class="alert alert-info">
+                    ℹ️ Informasi penting untuk Anda ketahui.
+                </div>
+            </div>
+
+            <!-- Form Demo -->
+            <div class="demo-section">
+                <h2 class="demo-title">📝 Form Elements</h2>
+                <form>
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Enter your name...">
+                    </div>
+                    <div class="form-group">
+                        <label>Select Option</label>
+                        <select>
+                            <option>Choose one...</option>
+                            <option>Option 1</option>
+                            <option>Option 2</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea rows="4" placeholder="Type your message..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-success">Submit Form</button>
+                </form>
+            </div>
+
+            <!-- Table Demo -->
+            <div class="demo-section">
+                <h2 class="demo-title">📊 Data Table</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Product Name</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>ASUS ROG STRIX</td>
+                            <td>Rp 15.000.000</td>
+                            <td>10</td>
+                            <td>
+                                <button class="btn btn-warning">Edit</button>
+                                <button class="btn btn-danger">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>LENOVO THINKPAD</td>
+                            <td>Rp 18.000.000</td>
+                            <td>8</td>
+                            <td>
+                                <button class="btn btn-warning">Edit</button>
+                                <button class="btn btn-danger">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>HP PAVILION</td>
+                            <td>Rp 12.000.000</td>
+                            <td>15</td>
+                            <td>
+                                <button class="btn btn-warning">Edit</button>
+                                <button class="btn btn-danger">Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Color Palette -->
+            <div class="demo-section">
+                <h2 class="demo-title">🎨 Color Palette</h2>
+                <div style="text-align: center;">
+                    <div class="color-box" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <div class="color-box" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    <div class="color-box" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    <div class="color-box" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);"></div>
+                    <div class="color-box" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                    <div class="color-box" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);"></div>
+                </div>
+            </div>
+
+            <!-- Total Box -->
+            <div class="total-box">
+                <h3>💎 Total Revenue This Month</h3>
+                <p>Rp 150.000.000</p>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // Add ripple effect on buttons
+        document.querySelectorAll('.btn').forEach(button => {
+            button.addEventListener('click', function(e) {
+                let ripple = document.createElement('span');
+                ripple.classList.add('ripple');
+                this.appendChild(ripple);
+                
+                setTimeout(() => ripple.remove(), 600);
+            });
+        });
+
+        // Table row click animation
+        document.querySelectorAll('table tbody tr').forEach(row => {
+            row.addEventListener('click', function() {
+                this.style.animation = 'pulse 0.5s';
+                setTimeout(() => {
+                    this.style.animation = '';
+                }, 500);
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Tech Stack - Toko Laptop</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #2d3748;
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #718096;
+            font-size: 1.2em;
+            margin-bottom: 40px;
+        }
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        .tech-card {
+            background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+            border: 3px solid transparent;
+        }
+        .tech-card:hover {
+            transform: translateY(-10px);
+            border-color: #667eea;
+        }
+        .tech-icon {
+            font-size: 4em;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        .tech-card h2 {
+            color: #2d3748;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        .tech-card .version {
+            text-align: center;
+            color: #667eea;
+            font-weight: 600;
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+        .features {
+            list-style: none;
+            padding: 0;
+        }
+        .features li {
+            padding: 8px 0;
+            color: #4a5568;
+            font-size: 0.95em;
+        }
+        .features li:before {
+            content: "✅ ";
+            margin-right: 8px;
+        }
+        .architecture {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+        }
+        .architecture h2 {
+            font-size: 2em;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .flow-diagram {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .flow-box {
+            background: rgba(255,255,255,0.2);
+            padding: 25px 35px;
+            border-radius: 10px;
+            font-size: 1.2em;
+            font-weight: 600;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+        .arrow {
+            font-size: 2em;
+            font-weight: bold;
+        }
+        .comparison {
+            margin-top: 40px;
+        }
+        .comparison h2 {
+            color: #2d3748;
+            font-size: 2em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+        table thead {
+            background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);
+            color: white;
+        }
+        table th {
+            padding: 16px;
+            text-align: left;
+            font-weight: 600;
+        }
+        table td {
+            padding: 14px 16px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .yes { color: #48bb78; font-weight: bold; }
+        .no { color: #f56565; font-weight: bold; }
+        .badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin: 5px;
+        }
+        .badge-html { background: #E34C26; color: white; }
+        .badge-css { background: #1572B6; color: white; }
+        .badge-js { background: #F7DF1E; color: black; }
+        .badge-php { background: #777BB4; color: white; }
+        .badge-mysql { background: #4479A1; color: white; }
+        .highlight-box {
+            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+            text-align: center;
+        }
+        .highlight-box h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        .highlight-box p {
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Frontend Technology Stack</h1>
+        <p class="subtitle">Aplikasi Penjualan Laptop - Pure Web Technologies</p>
+
+        <div>
+            <h2 style="text-align: center; color: #2d3748; margin-bottom: 30px;">Tech Stack Badges:</h2>
+            <div style="text-align: center;">
+                <span class="badge badge-html">HTML5</span>
+                <span class="badge badge-css">CSS3</span>
+                <span class="badge badge-js">Vanilla JavaScript</span>
+                <span class="badge badge-php">PHP Native</span>
+                <span class="badge badge-mysql">MySQL</span>
+            </div>
+        </div>
+
+        <!-- Architecture Diagram -->
+        <div class="architecture">
+            <h2>🏗️ Architecture Flow</h2>
+            <div class="flow-diagram">
+                <div class="flow-box">🌐 Browser</div>
+                <div class="arrow">↓</div>
+                <div class="flow-box">📄 HTML5</div>
+                <div class="arrow">↓</div>
+                <div class="flow-box">🎨 CSS3</div>
+                <div class="arrow">↓</div>
+                <div class="flow-box">⚡ JavaScript</div>
+                <div class="arrow">↓</div>
+                <div class="flow-box">🔧 PHP</div>
+                <div class="arrow">↓</div>
+                <div class="flow-box">🗄️ MySQL</div>
+            </div>
+        </div>
+
+        <!-- Tech Cards -->
+        <div class="tech-stack">
+            <!-- HTML5 -->
+            <div class="tech-card">
+                <div class="tech-icon">📄</div>
+                <h2>HTML5</h2>
+                <div class="version">Latest Standard</div>
+                <ul class="features">
+                    <li>Semantic markup</li>
+                    <li>Form validation</li>
+                    <li>Native input types</li>
+                    <li>Accessibility ready</li>
+                    <li>SEO optimized</li>
+                </ul>
+            </div>
+
+            <!-- CSS3 -->
+            <div class="tech-card">
+                <div class="tech-icon">🎨</div>
+                <h2>Pure CSS3</h2>
+                <div class="version">NO Frameworks!</div>
+                <ul class="features">
+                    <li>8+ Custom animations</li>
+                    <li>Flexbox & Grid layouts</li>
+                    <li>Gradient system</li>
+                    <li>Responsive design</li>
+                    <li>Custom scrollbar</li>
+                </ul>
+            </div>
+
+            <!-- JavaScript -->
+            <div class="tech-card">
+                <div class="tech-icon">⚡</div>
+                <h2>Vanilla JS</h2>
+                <div class="version">ES6+ Features</div>
+                <ul class="features">
+                    <li>No jQuery needed</li>
+                    <li>DOM manipulation</li>
+                    <li>Event handling</li>
+                    <li>Animations API</li>
+                    <li>Form validation</li>
+                </ul>
+            </div>
+
+            <!-- PHP -->
+            <div class="tech-card">
+                <div class="tech-icon">🔧</div>
+                <h2>PHP Native</h2>
+                <div class="version">Server-Side</div>
+                <ul class="features">
+                    <li>Database queries</li>
+                    <li>Form processing</li>
+                    <li>Session management</li>
+                    <li>Data validation</li>
+                    <li>CRUD operations</li>
+                </ul>
+            </div>
+
+            <!-- MySQL -->
+            <div class="tech-card">
+                <div class="tech-icon">🗄️</div>
+                <h2>MySQL</h2>
+                <div class="version">Database Engine</div>
+                <ul class="features">
+                    <li>Relational database</li>
+                    <li>Foreign keys</li>
+                    <li>Aggregate functions</li>
+                    <li>JOIN queries</li>
+                    <li>Transaction support</li>
+                </ul>
+            </div>
+
+            <!-- Design System -->
+            <div class="tech-card">
+                <div class="tech-icon">🎭</div>
+                <h2>Design System</h2>
+                <div class="version">Custom Built</div>
+                <ul class="features">
+                    <li>6+ Gradient palettes</li>
+                    <li>4px/8px spacing grid</li>
+                    <li>Typography scale</li>
+                    <li>Component library</li>
+                    <li>Animation library</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Comparison Table -->
+        <div class="comparison">
+            <h2>📊 Framework Comparison</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Our Stack</th>
+                        <th>Bootstrap</th>
+                        <th>React</th>
+                        <th>jQuery</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Dependencies</strong></td>
+                        <td class="yes">ZERO ✅</td>
+                        <td class="no">YES ❌</td>
+                        <td class="no">MANY ❌</td>
+                        <td class="no">YES ❌</td>
+                    </tr>
+                    <tr>
+                        <td><strong>File Size</strong></td>
+                        <td class="yes">~50KB ✅</td>
+                        <td class="no">~300KB ❌</td>
+                        <td class="no">~1MB+ ❌</td>
+                        <td class="no">~80KB ❌</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Learning Curve</strong></td>
+                        <td class="yes">Easy ✅</td>
+                        <td>Medium</td>
+                        <td class="no">Hard ❌</td>
+                        <td>Medium</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Customization</strong></td>
+                        <td class="yes">Full ✅</td>
+                        <td>Limited</td>
+                        <td>Full</td>
+                        <td>Full</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Performance</strong></td>
+                        <td class="yes">Excellent ✅</td>
+                        <td>Good</td>
+                        <td>Good</td>
+                        <td>Medium</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Build Process</strong></td>
+                        <td class="yes">None ✅</td>
+                        <td class="yes">None ✅</td>
+                        <td class="no">Required ❌</td>
+                        <td class="yes">None ✅</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Deployment</strong></td>
+                        <td class="yes">Easy ✅</td>
+                        <td class="yes">Easy ✅</td>
+                        <td class="no">Complex ❌</td>
+                        <td class="yes">Easy ✅</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Highlight Box -->
+        <div class="highlight-box">
+            <h2>🎯 Why Pure Web Technologies?</h2>
+            <p>
+                <strong>100% Custom Design</strong> - No framework limitations<br>
+                <strong>Lightning Fast</strong> - Zero dependencies overhead<br>
+                <strong>Easy to Learn</strong> - Web fundamentals only<br>
+                <strong>Full Control</strong> - Every pixel, every animation<br>
+                <strong>Production Ready</strong> - No build process needed
+            </p>
+        </div>
+
+        <!-- File Size Info -->
+        <div style="margin-top: 40px; padding: 30px; background: #f7fafc; border-radius: 15px;">
+            <h2 style="color: #2d3748; margin-bottom: 20px; text-align: center;">📦 File Sizes</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; text-align: center;">
+                <div>
+                    <div style="font-size: 2em; margin-bottom: 10px;">📄</div>
+                    <div style="color: #2d3748; font-weight: 600;">HTML Files</div>
+                    <div style="color: #667eea; font-size: 1.3em; font-weight: bold;">~2-5KB</div>
+                </div>
+                <div>
+                    <div style="font-size: 2em; margin-bottom: 10px;">🎨</div>
+                    <div style="color: #2d3748; font-weight: 600;">style.css</div>
+                    <div style="color: #667eea; font-size: 1.3em; font-weight: bold;">~15KB</div>
+                </div>
+                <div>
+                    <div style="font-size: 2em; margin-bottom: 10px;">⚡</div>
+                    <div style="color: #2d3748; font-weight: 600;">JavaScript</div>
+                    <div style="color: #667eea; font-size: 1.3em; font-weight: bold;">~5KB</div>
+                </div>
+                <div>
+                    <div style="font-size: 2em; margin-bottom: 10px;">🔧</div>
+                    <div style="color: #2d3748; font-weight: 600;">PHP Files</div>
+                    <div style="color: #667eea; font-size: 1.3em; font-weight: bold;">~3-8KB</div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 30px; padding: 20px; background: white; border-radius: 10px;">
+                <div style="font-size: 1.5em; color: #2d3748; font-weight: bold; margin-bottom: 10px;">Total Bundle Size</div>
+                <div style="font-size: 3em; color: #48bb78; font-weight: bold;">~25-40KB</div>
+                <div style="color: #718096; margin-top: 10px;">Compare with Bootstrap (~300KB) or React App (~1MB+)</div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Animate on scroll
+        const cards = document.querySelectorAll('.tech-card');
+        cards.forEach((card, index) => {
+            setTimeout(() => {
+                card.style.animation = 'fadeIn 0.6s ease-out';
+            }, index * 100);
+        });
+    </script>
+</body>
+</html>
